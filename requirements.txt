@@ -1,0 +1,23 @@
+# AeroSnap - Aerodynamic Simulator Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+numpy>=1.24.0
+scipy>=1.10.0
+trimesh>=4.0.0
+PyQt5>=5.15.0
+
+# 3D Visualization
+vtk>=9.2.0 # Not compatible with Python 3.14
+
+# Mesh processing
+networkx>=3.0
+
+# File format support
+pyglet>=2.0.0
+
+# PDF export
+reportlab>=4.0.0
+
+# Optional but recommended
+matplotlib>=3.7.0
